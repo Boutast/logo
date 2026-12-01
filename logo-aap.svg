@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 475 220" width="475" height="220">
+  <title>Logo AAP</title>
+  <g fill="none" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Barres centrales (alignées à la même hauteur) -->
+    <g stroke="#ed570d">
+      <line x1="50" y1="130" x2="110" y2="130"/>
+      <line x1="210" y1="130" x2="270" y2="130"/>
+      <line x1="330" y1="130" x2="400" y2="130"/>
+    </g>
+    <g stroke="#111111">
+      <!-- A -->
+      <path d="M80 30 L25 190 M80 30 L135 190"/>
+      <!-- A -->
+      <path d="M240 30 L185 190 M240 30 L295 190"/>
+      <!-- P : fût + panse -->
+      <path d="M330 190 L330 30 H400 A50 50 0 0 1 400 130"/>
+    </g>
+  </g>
+</svg>
